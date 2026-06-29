@@ -1,0 +1,41 @@
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+
+# Node/JS modules
+node_modules/
+dist/
+build/
+.svelte-kit/
+.next/
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env.development
+
+# IDEs
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Local Databases & local test logs
+*.db
+*.sqlite
+logs/
+*.log
