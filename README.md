@@ -4,7 +4,6 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-v0.110.0-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![React](https://img.shields.io/badge/React-v18-61DAFB?logo=react&logoColor=white)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-v5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Snowflake](https://img.shields.io/badge/Snowflake-Certified-29B6F6?logo=snowflake&logoColor=white)](https://www.snowflake.com/)
 [![Gemini](https://img.shields.io/badge/Gemini-2.5_Flash-orange?logo=google&logoColor=white)](https://deepmind.google/technologies/gemini/)
 
 An autonomous, multi-agent AI system designed to democratize business intelligence. Business users can query enterprise databases in plain English, and the system coordinates specialized AI agents to parse intent, validate safety, dynamically write and execute SQL queries, determine optimal visualizations, render interactive charts, and write analytical summaries.
