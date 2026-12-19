@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,55:1E3A8A,100:8B5CF6&height=190&section=header&text=Smart%20Enterprise%20Analytics&fontSize=42&fontColor=E6EDF7&fontAlignY=38&desc=Multi-Agent%20NL-to-SQL%20%C2%B7%20FastAPI%20%C2%B7%20React%20%C2%B7%20Gemini&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Smart Enterprise Analytics"/>
+
+</div>
+
 # Smart Enterprise Analytics Agent 🤖📊
 
 [![Python Version](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
